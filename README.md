@@ -28,7 +28,29 @@ I am pursuing a Bachelor of Science in Business Analytics and Information Manage
 
 ## Projects
 
-Academic and analytical projects will be added to this section as they are prepared for publication.
+### NYC Airbnb Investment Analyzer
+
+Academic team project analyzing 4,892 NYC listings using multiple linear regression, interactive price simulation and AI-assisted interpretation.
+
+**Skills:** Python · Gradio · scikit-learn · Plotly · Regression analysis
+
+[![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge)](https://github.com/apasumarthi06/nyc-airbnb-analysis)
+
+### IBM Workforce Attrition Analysis
+
+Academic team project using K-Means workforce segmentation and an interactive Dash dashboard for group-level retention planning.
+
+**Skills:** Python · Dash · Plotly · scikit-learn · K-Means · PCA
+
+[![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge)](https://github.com/apasumarthi06/ibm-workforce-attrition)
+
+### Lean Improvement Advisor — AI Chatbot Prototype
+
+Individual Colab/Gradio substitute demonstration of a group Dify project, illustrating structured Lean guidance, calculations and rule-based guardrails.
+
+**Skills:** Python · Gradio · Prompt engineering · Process optimization
+
+[![View Project](https://img.shields.io/badge/View_Project-24292F?style=for-the-badge)](https://github.com/apasumarthi06/ai-chatbot-prototype)
 
 ## Contact
 
